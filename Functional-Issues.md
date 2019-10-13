@@ -7,3 +7,6 @@ These you can select the horizontal ship placement button but not the vertical b
 
 * ### The reshuffle button
 Before the change the button for reshuffling was the right arrow key. This causes issues because if the player was to use the arrow key to change the placement direction of the ship and clicks the right arrow key then the player's grid would change and the player's ship placement would be lost and the player would have to start all over again. This would be very frustrating to the player, thus the reshuffling key was changed to 'r' so that the player would reshuffle only when the player wants to.
+
+*  ### deleted file
+Conversion.cs and humanplayer.cs was deleted due to them being empty
